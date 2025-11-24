@@ -3,7 +3,6 @@ import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { BrowserRouter } from 'react-router-dom';
 import { CreateTaskPage } from './CreateTaskPage';
-// TaskService is used in vi.mock below
 
 const mockCreateTask = vi.fn();
 const mockNavigate = vi.fn();

@@ -12,6 +12,7 @@
     "server": "json-server --watch db.json --port 3000",
     "start": "tsx server.ts",
     "start:dev": "tsx watch server.ts",
+    "stop": "pkill -f 'tsx server.ts' || pkill -f 'tsx watch server.ts' || echo 'No server process found'",
     "test": "npm run test:backend && npm run test:frontend",
     "test:backend": "cross-env NODE_ENV=test jest",
     "test:frontend": "vitest run",

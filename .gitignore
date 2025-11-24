@@ -73,3 +73,6 @@ task.json
 database.sqlite
 test-database.sqlite
 db.json
+
+# Husky внутрішні файли (не потрібні в репозиторії)
+.husky/_
